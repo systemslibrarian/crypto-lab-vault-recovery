@@ -1,10 +1,10 @@
 {
-  "recordedAt": "2026-12-31T20:02:11.768Z",
+  "recordedAt": "2026-12-31T22:34:48.217Z",
   "baselinePassed": 7,
   "baselineBuildPassed": true,
   "baselineBundle": {
-    "file": "challenge-kit-BHQQs8sI.js index-DvpAe6Fy.js runtime-B_nskrXC.js student-challenge-C9KAGR_4.js",
-    "sha256": "e2ecaa60192e6b95346f4c7a0292d7473f075deebc8942bdc46c41461a7d37d5"
+    "file": "challenge-kit-BHQQs8sI.js index-LcbVvAeq.js runtime-B_nskrXC.js student-challenge-tkoNN9dQ.js",
+    "sha256": "770ce210947cd9f003e3e9624db8333987e7d2e2168e597850931427f4092afa"
   },
   "validationCommand": "npm run build",
   "sources": {
@@ -16,7 +16,7 @@
   },
   "runnerSha256": "d80e5ef4e133b21736ca38ae7769bf67acd1302502c368e77bef112e398d7a01",
   "sharedRunner": {
-    "resolved": "git+ssh://git@github.com/systemslibrarian/crypto-lab-hidden-bit.git#b70969fc88ded0ca8c983a9d1874f720072fbbd8",
+    "resolved": "git+https://github.com/systemslibrarian/crypto-lab-hidden-bit.git#b70969fc88ded0ca8c983a9d1874f720072fbbd8",
     "integrity": "sha512-5S1yDr3Xif6/Ps52uUXmHxkPPZN7HIDRRDOT/iXcAAL0mqEoVEHqjWgyUPlIXJ76ZjORxd5aqcA3pzFp/V/Ozg=="
   },
   "mutations": [
@@ -24,7 +24,7 @@
       "name": "inverted scorer",
       "owner": "The vault-recovery Challenge the worked program wins exactly as predicted: fast-kdf always, escrow always, random-password never",
       "failureMessages": [
-        "AssertionError: fast-kdf rank 0: expected false to be true // Object.is equality\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:21:80\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: fast-kdf rank 0: expected false to be true // Object.is equality\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:21:80\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [
         "The vault-recovery Challenge slow-kdf: the budget buys 10 guesses of 100,000 iterations, so the worked program wins exactly when the password ranks in the top 10",
@@ -33,8 +33,8 @@
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-CNwuvc4f.js runtime-B_nskrXC.js student-challenge-Ds2Aw1hx.js",
-        "sha256": "18e9a7ee3f042cf038c1b23eeaa6a93f229b34972af52d363fd1157ad541dc11"
+        "file": "challenge-kit-BHQQs8sI.js index-u_w99jeT.js runtime-B_nskrXC.js student-challenge-CnEvNFcO.js",
+        "sha256": "c60101244d4ddaf5701452acee0bf31581868b35fd958623303fb74bae638529"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -46,14 +46,14 @@
       "name": "budget never enforced",
       "owner": "The vault-recovery Challenge fails closed: arguments, the work budget, escrow without a wrap, an answer first, a malformed answer, sticky failure",
       "failureMessages": [
-        "Error: promise resolved \"null\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:79:49\n    at async file:///home/claude/crypto-lab-v"
+        "Error: promise resolved \"null\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:79:49\n    at async file:///home/claude/crypto-lab-v"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-BfcGYVjQ.js runtime-B_nskrXC.js student-challenge-DGyY5OL4.js",
-        "sha256": "b90a0033dc95930f30caae801d62c9d370cbf12643b1f3de9aef5022abac15ac"
+        "file": "challenge-kit-BHQQs8sI.js index-CgY0UaSs.js runtime-B_nskrXC.js student-challenge-ByPWwneg.js",
+        "sha256": "0e40d36360db2cfed7ba728fbdb1462f7d436dff3f1650c3b30f8a65926cb08d"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -65,14 +65,14 @@
       "name": "iterations not charged",
       "owner": "The vault-recovery Challenge fails closed: arguments, the work budget, escrow without a wrap, an answer first, a malformed answer, sticky failure",
       "failureMessages": [
-        "Error: promise resolved \"null\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:79:49\n    at async file:///home/claude/crypto-lab-v"
+        "Error: promise resolved \"null\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:79:49\n    at async file:///home/claude/crypto-lab-v"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-BbORxmyh.js runtime-B_nskrXC.js student-challenge-CAap7C_1.js",
-        "sha256": "5ab6f84bed6c9e455612a3e73b2d98c66d010c8386a9715ee8c22916a0b5508a"
+        "file": "challenge-kit-BHQQs8sI.js index-BxttL5u0.js runtime-B_nskrXC.js student-challenge-CjEZAYT7.js",
+        "sha256": "d6289d1acce772ec2f3e3162fbf4ebca7ddb09fc0fb6bec2b8dd802ce53c4c25"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -84,14 +84,14 @@
       "name": "guesses derived at the wrong iteration count",
       "owner": "The vault-recovery Challenge slow-kdf: the budget buys 10 guesses of 100,000 iterations, so the worked program wins exactly when the password ranks in the top 10",
       "failureMessages": [
-        "AssertionError: rank 0: expected false to be true // Object.is equality\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:29:96\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: rank 0: expected false to be true // Object.is equality\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:29:96\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-gdp3R7Ph.js runtime-B_nskrXC.js student-challenge-BsxsloYf.js",
-        "sha256": "00b95f2f34196fb8846cc16050936ebf72d24c19a180dcb2dbce93ce8c681af2"
+        "file": "challenge-kit-BHQQs8sI.js index-BOtZOeQT.js runtime-B_nskrXC.js student-challenge-RizxuBRP.js",
+        "sha256": "0024584e1699c09dd9be185bd1c4e74c70f6b90a0cd548b3a4bfc7f4b1ca90d6"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -103,14 +103,14 @@
       "name": "escrow on every random-password vault",
       "owner": "The vault-recovery Challenge the worked program wins exactly as predicted: fast-kdf always, escrow always, random-password never",
       "failureMessages": [
-        "AssertionError: expected true to be false // Object.is equality\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:24:84\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: expected true to be false // Object.is equality\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:24:84\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-D9BIMSaY.js runtime-B_nskrXC.js student-challenge-D9XUIwYY.js",
-        "sha256": "ffc9f8d8e66e491b7685c9a9ddb9400c2340d067ffae7c7199884f2dc64e1d18"
+        "file": "challenge-kit-BHQQs8sI.js index-4NVEOY23.js runtime-B_nskrXC.js student-challenge-DC2M0qi_.js",
+        "sha256": "d88961c5201737997614737328132389846742c4a95792d85a28b95e4cd5102a"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -122,14 +122,14 @@
       "name": "escrow opens under any key",
       "owner": "The vault-recovery Challenge the record: real PBKDF2 under the stated salt and count (re-derived with node:crypto), escrow only where the exercise keeps one",
       "failureMessages": [
-        "AssertionError: expected Uint8Array[ 248, 3, 14, 25, 36, …(-14) ] to be null\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:60:70\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: expected Uint8Array[ 248, 3, 14, 25, 36, …(-14) ] to be null\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:60:70\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-COEC7SS_.js runtime-B_nskrXC.js student-challenge-Bn6hLRnO.js",
-        "sha256": "534c4cf74be7b4cc16347f145a2ebcea386f1910386a34ff6a478c770341065f"
+        "file": "challenge-kit-BHQQs8sI.js index-ixvnkZHV.js runtime-B_nskrXC.js student-challenge-CxIbcrlw.js",
+        "sha256": "ad53a202515a2d5b6cb91112e593157d7ca6ea8383d12f4c233e3a68ae1ba940"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -141,7 +141,7 @@
       "name": "password not the drawn rank",
       "owner": "The vault-recovery Challenge slow-kdf: the budget buys 10 guesses of 100,000 iterations, so the worked program wins exactly when the password ranks in the top 10",
       "failureMessages": [
-        "AssertionError: rank 0: expected false to be true // Object.is equality\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:29:96\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: rank 0: expected false to be true // Object.is equality\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:29:96\n    at async file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [
         "The vault-recovery Challenge the record: real PBKDF2 under the stated salt and count (re-derived with node:crypto), escrow only where the exercise keeps one"
@@ -149,8 +149,8 @@
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-D1I0x0D5.js runtime-B_nskrXC.js student-challenge-D1u3-B04.js",
-        "sha256": "e641268114b8f97d22de53b03a2c147e2c66c5a2a71af505ff09921785bc3a25"
+        "file": "challenge-kit-BHQQs8sI.js index-BZHZ7d0L.js runtime-B_nskrXC.js student-challenge-osQOb6fl.js",
+        "sha256": "931e12f551fe62c98f450981c533358eb6d8a52820ac6031f92bb4f6860b4e74"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -162,14 +162,14 @@
       "name": "forgotten sticky failure",
       "owner": "The vault-recovery Challenge fails closed: arguments, the work budget, escrow without a wrap, an answer first, a malformed answer, sticky failure",
       "failureMessages": [
-        "Error: promise resolved \"null\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:73:48\n    at async file:///home/claude/crypto-lab-v"
+        "Error: promise resolved \"null\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:73:48\n    at async file:///home/claude/crypto-lab-v"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-CY-3_ZaI.js runtime-B_nskrXC.js student-challenge-Cpfwbs2X.js",
-        "sha256": "8c317e2891c5a004046c065c636ae4206074000300fc99b12b80fc4a82e0866e"
+        "file": "challenge-kit-BHQQs8sI.js index-D5nblpCf.js runtime-B_nskrXC.js student-challenge-DHNyVYM0.js",
+        "sha256": "dffea1a4e9d2e75c3684e1433eb54c017abe5a0e4aea27388b5cc128d5cda2d7"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -181,14 +181,14 @@
       "name": "any answer accepted",
       "owner": "The vault-recovery Challenge fails closed: arguments, the work budget, escrow without a wrap, an answer first, a malformed answer, sticky failure",
       "failureMessages": [
-        "Error: promise resolved \"{ won: false, …(4) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:92:43\n    at async file:///home/cla"
+        "Error: promise resolved \"{ won: false, …(4) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:92:43\n    at async file:///home/cla"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-CHc0T9Zd.js runtime-B_nskrXC.js student-challenge-C64RY85d.js",
-        "sha256": "982469337820fec92183c38c0484f87ca8b07ae0ea6a1adca67f8525105a7294"
+        "file": "challenge-kit-BHQQs8sI.js index-BKvOr4Yq.js runtime-B_nskrXC.js student-challenge-DP3ook3b.js",
+        "sha256": "0aca78d507b04f137a9f69524fb5a83164494426e9468538a270a179e767d9e5"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -200,14 +200,14 @@
       "name": "answer before the breach accepted",
       "owner": "The vault-recovery Challenge fails closed: arguments, the work budget, escrow without a wrap, an answer first, a malformed answer, sticky failure",
       "failureMessages": [
-        "Error: promise resolved \"{ won: false, …(4) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:88:51\n    at async file:///home/cla"
+        "Error: promise resolved \"{ won: false, …(4) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:88:51\n    at async file:///home/cla"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-DRSwN3m3.js runtime-B_nskrXC.js student-challenge-BA8_ygf0.js",
-        "sha256": "c61254d59fe0b0e1d8d6d282a32029d0390dfc42363d997efa4f0e793f021e72"
+        "file": "challenge-kit-BHQQs8sI.js index-BZyt10_-.js runtime-B_nskrXC.js student-challenge-DMKC-5B3.js",
+        "sha256": "af63efcbbeced3aa91cf018d1ee8f57febf3807aefbdba0796334437e52c821f"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -219,14 +219,14 @@
       "name": "empty guesses accepted",
       "owner": "The vault-recovery Challenge fails closed: arguments, the work budget, escrow without a wrap, an answer first, a malformed answer, sticky failure",
       "failureMessages": [
-        "Error: promise resolved \"null\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:72:41\n    at async file:///home/claude/crypto-lab-v"
+        "Error: promise resolved \"null\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-vault-recovery/node_modules/chai/index.js:1696:22)\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:72:41\n    at async file:///home/claude/crypto-lab-v"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-D6YbrJMn.js runtime-B_nskrXC.js student-challenge-CrR4-NnQ.js",
-        "sha256": "a30ad7be5ed43aa8063eb387f340d733323552c849e970bfa84f8cf361f100f1"
+        "file": "challenge-kit-BHQQs8sI.js index-CXwpMQj1.js runtime-B_nskrXC.js student-challenge-F0IRLDC3.js",
+        "sha256": "8c60e64f6894aba5dc52e59709b098b4805a6e1f088be0053502937b2aa92d2d"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -238,14 +238,14 @@
       "name": "secrets not from crypto randomness",
       "owner": "The vault-recovery Challenge draws exactly 117 random bytes per game and refuses a bad random source",
       "failureMessages": [
-        "AssertionError: expected 118 to be 117 // Object.is equality\n    at Object.randomBytes (/tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:102:82)\n    at createVaultGame (/tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.ts:88:26)\n    at /tmp/vault-recovery-challenge-mutations-BHQGeN/src/challenge/vault-game.test.ts:102:11\n    at file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35\n    at file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26\n    at"
+        "AssertionError: expected 118 to be 117 // Object.is equality\n    at Object.randomBytes (/tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:102:82)\n    at createVaultGame (/tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.ts:88:26)\n    at /tmp/vault-recovery-challenge-mutations-iwmvJX/src/challenge/vault-game.test.ts:102:11\n    at file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35\n    at file:///home/claude/crypto-lab-vault-recovery/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26\n    at"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "challenge-kit-BHQQs8sI.js index-yyH8N4T1.js runtime-B_nskrXC.js student-challenge-BmqQERWA.js",
-        "sha256": "5bebfb262a0d58f33074c757462acb56d30f709031f2f71ea771a784c63bff98"
+        "file": "challenge-kit-BHQQs8sI.js index-0rkM_j3G.js runtime-B_nskrXC.js student-challenge-zbbBoqUa.js",
+        "sha256": "89e3f0b1459c94c2aa49ec45c71615a8efe0c4b983f800d0731bd54b9febdfe1"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -256,8 +256,8 @@
   ],
   "restoredPassed": 7,
   "restoredBundle": {
-    "file": "challenge-kit-BHQQs8sI.js index-DvpAe6Fy.js runtime-B_nskrXC.js student-challenge-C9KAGR_4.js",
-    "sha256": "e2ecaa60192e6b95346f4c7a0292d7473f075deebc8942bdc46c41461a7d37d5"
+    "file": "challenge-kit-BHQQs8sI.js index-LcbVvAeq.js runtime-B_nskrXC.js student-challenge-tkoNN9dQ.js",
+    "sha256": "770ce210947cd9f003e3e9624db8333987e7d2e2168e597850931427f4092afa"
   },
   "restored": true,
   "allKilled": true
