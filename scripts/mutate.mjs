@@ -127,8 +127,8 @@ export const MUTATIONS = [
   {
     id: 'M14', what: 'the breach does not reach the escrow key (the fixture’s breach opens nothing)',
     file: 'src/vault/fixture.ts',
-    anchor: '  const stolen = { record: v.record, escrowKey: v.escrowKey };',
-    replace: '  const stolen = { record: v.record, escrowKey: v.escrowKey ? null : null };',
+    anchor: "  const stolen = { record: v.record, escrowKey: setting === 'same-servers' ? v.escrowKey : null };",
+    replace: "  const stolen = { record: v.record, escrowKey: setting === 'same-servers' ? null : null };",
     owner: CLAIM('the negative claim: every end-to-end check passes'),
   },
   {
@@ -151,6 +151,71 @@ export const MUTATIONS = [
     anchor: '--text-dim: #b3bdc8;',
     replace: '--text-dim: #4a525c;',
     owner: A11Y,
+  },
+  // ── Review fixes, 31 Dec 2026 (docs/review-2026-12-31.md) ──────────────────
+  {
+    id: 'M18', what: 'V1: the new device accepts an opened key that does not match the commitment',
+    file: 'src/vault/ceremony.ts',
+    anchor: 'const commitmentOk = equal(await commit(ePubSeenByNew), commitmentToNew);',
+    replace: "const commitmentOk = equal(await commit(ePubSeenByNew), commitmentToNew) || mode === 'reopen';",
+    owner: CLAIM('the lost-device ceremony FAIL-CLOSED: a server that opens a different key'),
+  },
+  {
+    id: 'M19', what: 'V1: anything but "codes-differ" sends the key (no explicit confirmation needed)',
+    file: 'src/vault/ceremony.ts',
+    anchor: "      if (decision !== 'codes-match' && decision !== 'codes-differ') return refuse(CEREMONY_REFUSAL.noConfirmation);\n",
+    replace: '',
+    owner: UNIT('FAIL-CLOSED: refusal without confirmation'),
+  },
+  {
+    id: 'M20', what: 'V1: a decided session is not retired (it keeps its ephemeral key and can send again)',
+    file: 'src/vault/ceremony.ts',
+    anchor: "      oldEph = null;\n      if (decision === 'codes-differ') {",
+    replace: "      if (decision === 'codes-differ') {",
+    prelude: { anchor: "      state = 'sent';", replace: "      state = 'compare';" },
+    owner: UNIT('FAIL-CLOSED: session retirement'),
+  },
+  {
+    id: 'M21', what: 'V2: the threshold policy is not enforced (k − 1 shares are interpolated)',
+    file: 'src/vault/vault.ts',
+    anchor: "  if (xs.size < k) return refuse('below-threshold',",
+    replace: "  if (xs.size < 1) return refuse('below-threshold',",
+    owner: CLAIM('codes and trustees: the code decodes outside the page'),
+  },
+  {
+    id: 'M22', what: 'V2: a duplicated trustee is not refused by the policy',
+    file: 'src/vault/vault.ts',
+    anchor: "  if (xs.size !== shares.length) return refuse('duplicate',",
+    replace: "  if (shares.length < 0 && xs.size !== shares.length) return refuse('duplicate',",
+    owner: UNIT('FAIL-CLOSED: a duplicated trustee is refused'),
+  },
+  {
+    id: 'M23', what: 'V2: shares beyond k are not checked against the first k',
+    file: 'src/vault/vault.ts',
+    anchor: '    if (!equal(interpolateAt(basis, extra.x), extra.y)) {',
+    replace: '    if (!equal(interpolateAt(basis, extra.x), interpolateAt(basis, extra.x))) {',
+    owner: CLAIM('trustee policy: a damaged share at exactly k'),
+  },
+  {
+    id: 'M24', what: 'V2: a share naming a trustee beyond n is accepted',
+    file: 'src/vault/vault.ts',
+    anchor: '    if (!Number.isInteger(s.x) || s.x < 1 || s.x > n) return refuse(',
+    replace: '    if (!Number.isInteger(s.x) || s.x < 1 || s.x > 255) return refuse(',
+    owner: UNIT('FAIL-CLOSED: malformed shares'),
+  },
+  {
+    id: 'M25', what: 'V3: a database breach reaches the escrow key even when it is kept in separate custody',
+    file: 'src/vault/fixture.ts',
+    anchor: "escrowKey: setting === 'same-servers' ? v.escrowKey : null };",
+    replace: "escrowKey: setting !== 'off' ? v.escrowKey : null };",
+    owner: CLAIM('trust boundaries: a database theft that does not reach the escrow key'),
+  },
+  {
+    id: 'M26', what: 'V3: the lost phone’s already-copied note is tested against the rotated ciphertext',
+    file: 'src/ui/devicePanel.ts',
+    anchor: "const thiefOpensOldCopy = (await open(thiefKey, fromHex(v.record.note), 'note')) !== null;",
+    replace: "const thiefOpensOldCopy = (await open(thiefKey, fromHex(next.record.note), 'note')) !== null;",
+    owner: CLAIM('the lost phone: rotation shuts it out'),
   },
 ];
 

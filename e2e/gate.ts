@@ -692,6 +692,12 @@ export async function driveAllStates(page: Page, theme: string): Promise<void> {
   await page.locator('#tr-run').click();
   await expect(page.locator('#tr-out .verdict[data-verdict="below-threshold"]')).toHaveCount(1);
   await scanAt('Trustees: below the threshold');
+  await page.locator('#tr-ans-2').check();
+  await page.locator('#tr-ans-3').check();
+  await page.locator('#tr-corrupt').check();
+  await page.locator('#tr-run').click();
+  await expect(page.locator('#tr-out .verdict[data-verdict="inconsistent-shares"]')).toHaveCount(1);
+  await scanAt('Trustees: a damaged share, inconsistent');
 
   // ── The lost-device ceremony ────────────────────────────────────────────
   await openTab(page, /The lost-device ceremony/, '#panel-device');
@@ -702,6 +708,10 @@ export async function driveAllStates(page: Page, theme: string): Promise<void> {
   await page.locator('#dv-send').click();
   await expect(page.locator('#dv-result .verdict[data-verdict="server-has-key"]')).toHaveCount(1);
   await scanAt('Device: sent anyway, the server has the key');
+  await page.locator('#dv-mode').selectOption('reopen');
+  await page.locator('#dv-start').click();
+  await expect(page.locator('#dv-result .verdict[data-verdict="commitment-mismatch"]')).toHaveCount(1);
+  await scanAt('Device: commitment mismatch, aborted');
   await page.locator('#lost-rotate').uncheck();
   await page.locator('#lost-run').click();
   await expect(page.locator('#lost-out .verdict[data-verdict="lost-phone-still-opens"]')).toHaveCount(1, { timeout: 30_000 });
@@ -726,6 +736,10 @@ export async function driveAllStates(page: Page, theme: string): Promise<void> {
   await page.locator('#es-run').click();
   await expect(page.locator('#es-out .verdict[data-verdict="all-checks-passed-vault-opened"]')).toHaveCount(1, { timeout: 60_000 });
   await scanAt('Escrow: the negative-claim fixture');
+  await page.locator('#es-mode').selectOption('custody');
+  await page.locator('#es-run').click();
+  await expect(page.locator('#es-out .verdict[data-verdict="all-checks-passed-vault-closed"]')).toHaveCount(1, { timeout: 60_000 });
+  await scanAt('Escrow: key in separate custody');
 
   // ── Student Python Challenge ────────────────────────────────────────────
   await openTab(page, /^Challenge$/, '#challenge');

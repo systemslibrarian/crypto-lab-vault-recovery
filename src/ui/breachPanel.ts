@@ -106,7 +106,7 @@ export function renderBreachPanel(root: HTMLElement): void {
     stealBtn.removeAttribute('disabled');
     const ok = sameKey(s.secret, secret);
     pinOut.replaceChildren(
-      h('p', { 'data-field': 'pin-search' }, `Offline, with no counter: PIN ${s.pin ?? 'not found'} after ${int(s.tried)} tries in ${ms(s.ms)} (PBKDF2 with ${int(pinRec.iterations)} iterations per try).`),
+      h('p', { 'data-field': 'pin-search' }, `Offline, with no counter: PIN ${s.pin ?? 'not found'} after ${int(s.tried)} tries in ${ms(s.ms)} (PBKDF2 with ${int(pinRec.iterations)} iterations per try). This search is real computation on this device; the ten-try limit above is the modelled guard’s rule, and it never touched the stolen copy.`),
       ok
         ? verdict('alarm', `THE STOLEN RECORD GAVE UP THE PIN IN ${int(s.tried)} TRIES — the 10-try limit was a rule of the guard, not of the cryptography.`)
         : verdict('fail', 'THE SEARCH DID NOT FIND THE PIN.'),
@@ -138,6 +138,10 @@ export function renderBreachPanel(root: HTMLElement): void {
     ),
     h('h3', {}, 'A four-digit PIN needs a guard'),
     h('p', {}, `A PIN has only 10,000 values, so no KDF can protect it from an offline search. Deployed designs keep the PIN-protected record inside hardware that counts wrong tries: Apple’s escrow HSMs allow ${PIN_LIMIT} attempts and then destroy the record; Signal’s secure value recovery uses an SGX enclave to cap guesses. Below, the guard is a model of that rule in this page — not hardware.`),
+    h('ul', { class: 'plain-list', role: 'list', id: 'pin-modes' },
+      h('li', { 'data-mode': 'modelled' }, h('strong', {}, 'Modelled enforcement: '), 'trying a PIN at the guard. The counter and the destruction are a state machine in this page.'),
+      h('li', { 'data-mode': 'real' }, h('strong', {}, 'Real computation: '), 'the offline search of a stolen copy. Every try runs PBKDF2 and an AES-GCM open, with nothing counting.'),
+    ),
     h('fieldset', { class: 'controls' }, h('legend', {}, 'The guarded PIN'),
       control('pin-try', 'Guess the PIN (four digits)', pinIn),
       h('div', { class: 'action-row' }, tryBtn, stealBtn, newBtn),

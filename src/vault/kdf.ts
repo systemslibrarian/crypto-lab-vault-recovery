@@ -1,6 +1,6 @@
 /**
  * Key derivation. PBKDF2-HMAC-SHA256 and HKDF-SHA256 run in WebCrypto; Argon2id comes from
- * @noble/hashes 2.5.0 (WebCrypto has no memory-hard function). Passwords are UTF-8 bytes.
+ * @noble/hashes, version pinned in package.json (WebCrypto has no memory-hard function). Passwords are UTF-8 bytes.
  */
 import { argon2idAsync } from '@noble/hashes/argon2.js';
 import { buf, type Bytes } from './bytes';

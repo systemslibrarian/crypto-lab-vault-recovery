@@ -59,7 +59,7 @@
     "doi": "10.1007/11535218_19",
     "catalogId": "CL16221",
     "checkedUtc": "2026-12-31",
-    "note": "The lost-device ceremony: Short authenticated strings: two devices compare a few digits over a channel the attacker cannot change (your eyes). The commitment comes first so that a relay cannot search for keys whose short codes collide."
+    "note": "The lost-device ceremony: Short authenticated strings: two devices compare a few digits over a channel the attacker cannot change (your eyes), with a commitment sent first so that a relay cannot search for codes that collide. Vaudenay’s protocol commits to random strings and compares their XOR; this lab borrows the commit-first idea for a simpler hash construction and claims no proof from his theorem."
   },
   {
     "label": "How guessable passwords are",

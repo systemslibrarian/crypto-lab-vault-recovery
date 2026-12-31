@@ -14,7 +14,7 @@ import { open, seal } from './aead';
 import { concat, contains, fromHex, fromUtf8, toHex, utf8, type Bytes, type RandomBytes, webRandom, equal } from './bytes';
 import { codeKek, encodeCode, parseCode } from './code';
 import { derivePasswordKek, type PasswordKdf } from './kdf';
-import { combine, split, type Share } from './shamir';
+import { combine, interpolateAt, split, type Share } from './shamir';
 
 export interface VaultOptions {
   readonly password: string;
@@ -46,6 +46,9 @@ export interface Vault {
   readonly escrowKey: Bytes | null;
   readonly options: VaultOptions;
 }
+
+/** The vault key's length, and so every trustee share's. */
+export const KEY_BYTES = 32;
 
 export const TRUSTEES = ['Ana', 'Bo', 'Chen', 'Dara', 'Eli', 'Fay', 'Gil'];
 
@@ -110,10 +113,43 @@ export async function recoverWithCode(record: ServerRecord, typed: string): Prom
   return finish('code', record, await open(kek, fromHex(record.wraps.code), 'code'), 'Wrong recovery code: the code wrap’s GCM tag fails.');
 }
 
-export async function recoverWithTrustees(record: ServerRecord, shares: readonly Share[]): Promise<Recovery> {
-  if (shares.length === 0) return { path: 'trustees', key: null, note: null, reason: 'No trustee has answered.' };
-  // Fewer than k shares still interpolate to a key — just not the right one, and GCM says so.
-  return finish('trustees', record, combine(shares), '');
+/** Why a trustee recovery was refused BEFORE any interpolation (policy and input checks). */
+export type TrusteeRefusal = 'none-answered' | 'malformed' | 'duplicate' | 'below-threshold' | 'inconsistent';
+
+export interface TrusteeRecovery extends Recovery {
+  /** Set when the policy refused the shares before interpolating; the key is then null. */
+  readonly refusal?: TrusteeRefusal;
+}
+
+/**
+ * Trustee recovery under the vault's policy: k DISTINCT, well-formed shares from trustees 1..n.
+ * Fewer than k are refused before any interpolation — interpolation would return a key for any
+ * nonempty set, and showing what k − 1 shares do NOT determine is the math exhibit's job
+ * (impliedMissingShares), not recovery's. More than k are checked for consistency: every extra
+ * share must lie on the polynomial through the first k. Exactly k shares cannot be checked by
+ * Shamir alone; the note's GCM tag is then the check.
+ *
+ * Shamir's scheme says nothing about WHO is asking or WHO answered: authenticating the requester to
+ * each trustee, and each share to the requester, are separate mechanisms this page does not build.
+ */
+export async function recoverWithTrustees(record: ServerRecord, shares: readonly Share[]): Promise<TrusteeRecovery> {
+  const { k, n } = record.trustees;
+  const refuse = (refusal: TrusteeRefusal, reason: string): TrusteeRecovery => ({ path: 'trustees', key: null, note: null, reason, refusal });
+  if (shares.length === 0) return refuse('none-answered', 'No trustee has answered.');
+  for (const s of shares) {
+    if (!Number.isInteger(s.x) || s.x < 1 || s.x > n) return refuse('malformed', `A share names trustee x = ${String(s.x)}; this vault’s trustees are x = 1 to ${n}.`);
+    if (!(s.y instanceof Uint8Array) || s.y.length !== KEY_BYTES) return refuse('malformed', `Trustee ${s.x}’s share is ${s.y instanceof Uint8Array ? s.y.length : 'not'} bytes; a share of the vault key is ${KEY_BYTES}.`);
+  }
+  const xs = new Set(shares.map((s) => s.x));
+  if (xs.size !== shares.length) return refuse('duplicate', 'The same trustee answered twice; a trustee counts once. Nothing was interpolated.');
+  if (xs.size < k) return refuse('below-threshold', `${xs.size} distinct trustee${xs.size === 1 ? '' : 's'} answered; the policy needs ${k}. Nothing was interpolated.`);
+  const basis = shares.slice(0, k);
+  for (const extra of shares.slice(k)) {
+    if (!equal(interpolateAt(basis, extra.x), extra.y)) {
+      return refuse('inconsistent', `The ${shares.length} shares do not lie on one polynomial of degree ${k - 1}: trustee ${extra.x}’s share disagrees with the first ${k}. At least one share is wrong; nothing was accepted.`);
+    }
+  }
+  return finish('trustees', record, combine(basis), '');
 }
 
 export async function recoverWithEscrow(record: ServerRecord, escrowKey: Uint8Array | null): Promise<Recovery> {

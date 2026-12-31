@@ -86,7 +86,7 @@ export const EXHIBIT_NOTES = {
     { paper: SHAMIR, why: 'The threshold scheme behind the trustees: a secret is the constant term of a random polynomial of degree k − 1, any k values fix it, and fewer leave every value possible.' },
   ],
   'panel-device': [
-    { paper: VAUDENAY, why: 'Short authenticated strings: two devices compare a few digits over a channel the attacker cannot change (your eyes). The commitment comes first so that a relay cannot search for keys whose short codes collide.' },
+    { paper: VAUDENAY, why: 'Short authenticated strings: two devices compare a few digits over a channel the attacker cannot change (your eyes), with a commitment sent first so that a relay cannot search for codes that collide. Vaudenay’s protocol commits to random strings and compares their XOR; this lab borrows the commit-first idea for a simpler hash construction and claims no proof from his theorem.' },
     { paper: RFC5869, why: 'The transfer key is HKDF of the ECDH shared secret, salted with both public keys so that it is bound to the keys the two codes were computed from.' },
   ],
   'panel-breach': [

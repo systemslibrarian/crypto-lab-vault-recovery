@@ -9,7 +9,7 @@ reviewed. Written 31 December 2026.
    and is about recovering the *data* key of an end-to-end-encrypted vault, which an account reset
    cannot do. Both labs are linked under Related demos.
 2. **Argon2id from a library.** WebCrypto has no memory-hard KDF. Argon2id comes from
-   `@noble/hashes` 2.5.0 (already in the dependency tree through the shared Challenge component),
+   `@noble/hashes` 2.5.0 at the time (since bumped by Dependabot; `package.json` holds the pin) (already in the dependency tree through the shared Challenge component),
    pinned exactly and checked on the page against RFC 9106 §5.3. The teaching subject is the
    recovery architecture, not Argon2's internals, so its internals are not re-implemented.
 3. **Shamir over GF(2^8), byte-wise.** Chosen over a prime field so a 32-byte key splits without

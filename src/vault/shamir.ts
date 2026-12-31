@@ -69,6 +69,11 @@ export function combine(shares: readonly Share[]): Bytes {
   return out;
 }
 
+/** Every byte of the polynomial through `shares`, evaluated at x (the consistency check for extra shares). */
+export function interpolateAt(shares: readonly Share[], x: number): Bytes {
+  return Uint8Array.from({ length: shares[0].y.length }, (_, b) => lagrangeAt(shares.map((s) => ({ x: s.x, y: s.y[b] })), x));
+}
+
 /**
  * With k − 1 shares, which values of one secret byte are still possible? For every candidate c,
  * the points (0, c) and the k − 1 shares fix one polynomial of degree k − 1; evaluating it at a

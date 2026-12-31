@@ -155,7 +155,7 @@ test.describe('displayed claims', () => {
     await page.locator('#rc-open').click();
     await expect(page.locator('#rc-out .verdict[data-verdict="code-malformed"]')).toContainText('“U” is not in the recovery-code alphabet');
 
-    type Tr = { k: number; n: number; shares: { x: number; y: string }[]; answering: number[]; vaultKey: string; rebuilt: string; impliedDistinct: number | null };
+    type Tr = { k: number; n: number; shares: { x: number; y: string }[]; answering: number[]; answeringShares: { x: number; y: string }[]; corrupted: boolean; vaultKey: string; rebuilt: string | null; refusal: string | null; reason: string; interpolatedAnyway: string | null; impliedDistinct: number | null };
     await page.locator('#tr-run').click();
     await expect(page.locator('#tr-out .verdict[data-verdict="rebuilt"]')).toBeVisible();
     const full = await raw<Tr>(page, 'tr-raw');
@@ -164,20 +164,55 @@ test.describe('displayed claims', () => {
     await page.locator('#tr-ans-2').uncheck();
     await page.locator('#tr-run').click();
     await expect(page.locator('#tr-out .verdict[data-verdict="below-threshold"]')).toBeVisible();
+    await expect(page.locator('#tr-out .verdict')).toContainText('REFUSED BEFORE INTERPOLATION');
     const two = await raw<Tr>(page, 'tr-raw');
     const answering = two.shares.filter((s) => two.answering.includes(s.x));
-    expect(two.rebuilt).toBe(interpolate(answering));
-    expect(two.rebuilt).not.toBe(two.vaultKey);
+    expect(answering).toHaveLength(two.k - 1);
+    // The policy refused: no key was rebuilt. The math aside interpolated anyway, and got a wrong key.
+    expect([two.rebuilt, two.refusal]).toEqual([null, 'below-threshold']);
+    expect(two.interpolatedAnyway).toBe(interpolate(answering));
+    expect(two.interpolatedAnyway).not.toBe(two.vaultKey);
     // Every candidate first byte implies a different share for trustee 3: nothing is ruled out.
     const implied = new Set(Array.from({ length: 256 }, (_, v) => lagrange([{ x: 0, y: v }, ...answering.map((s) => ({ x: s.x, y: hex(s.y)[0] }))], 3)));
     expect(implied.size).toBe(256);
     expect(two.impliedDistinct).toBe(256);
   });
 
+  test('trustee policy: a damaged share at exactly k is interpolated and refused by the GCM tag; with a fourth share it is caught as inconsistent before any key is made', async ({ page }) => {
+    await boot(page, 'dark');
+    await openTab(page, /Codes and trustees/);
+    type Tr = { k: number; answeringShares: { x: number; y: string }[]; shares: { x: number; y: string }[]; vaultKey: string; rebuilt: string | null; refusal: string | null; reason: string };
+    await page.locator('#tr-corrupt').check();
+    await page.locator('#tr-run').click();
+    await expect(page.locator('#tr-out .verdict[data-verdict="wrong-key-refused"]')).toBeVisible();
+    const three = await raw<Tr>(page, 'tr-raw');
+    expect(three.answeringShares).toHaveLength(3);
+    // Independently: the damaged share differs from the dealt one in exactly its first byte, and the three interpolate to a wrong key.
+    const dealt = three.shares.find((s) => s.x === three.answeringShares[0].x)!;
+    expect(hex(three.answeringShares[0].y)[0] ^ hex(dealt.y)[0]).toBe(1);
+    expect(three.answeringShares[0].y.slice(2)).toBe(dealt.y.slice(2));
+    expect(three.rebuilt).toBe(interpolate(three.answeringShares));
+    expect(three.rebuilt).not.toBe(three.vaultKey);
+    expect(three.reason).toContain('GCM tag fails');
+    await page.locator('#tr-ans-3').check();
+    await page.locator('#tr-run').click();
+    await expect(page.locator('#tr-out .verdict[data-verdict="inconsistent-shares"]')).toBeVisible();
+    const four = await raw<Tr>(page, 'tr-raw');
+    expect([four.rebuilt, four.refusal]).toEqual([null, 'inconsistent']);
+    // The fourth share does not lie on the polynomial through the first three (re-interpolated here).
+    const [a, b, c, d] = four.answeringShares;
+    const predicted = Buffer.from(Array.from({ length: 32 }, (_, i) => lagrange([a, b, c].map((s) => ({ x: s.x, y: hex(s.y)[i] })), d.x))).toString('hex');
+    expect(predicted).not.toBe(d.y);
+    // Without the damage the same four agree, and the vault opens.
+    await page.locator('#tr-corrupt').uncheck();
+    await page.locator('#tr-run').click();
+    await expect(page.locator('#tr-out .verdict[data-verdict="rebuilt"]')).toBeVisible();
+  });
+
   test('the lost-device ceremony: the codes are recomputed from the printed keys; a swapped key changes them and sending anyway gives the server the key', async ({ page }) => {
     await boot(page, 'dark');
     await openTab(page, /The lost-device ceremony/);
-    type Run = { mode: string; commitmentSeen: string; commitmentOk: boolean; nPubTrue: string; nPubSeenByOld: string; ePubTrue: string; ePubSeenByNew: string; codeOld: string; codeNew: string; codesMatch: boolean; sent: { newDeviceGot: boolean; serverGot: boolean } | null };
+    type Run = { mode: string; commitmentSeen: string; commitmentOk: boolean; nPubTrue: string; nPubSeenByOld: string; ePubTrue: string; ePubSeenByNew: string; codeOld: string; codeNew: string | null; codesMatch: boolean; sent: { newDeviceGot: boolean; serverGot: boolean } | null; state: string; status: string; comparison?: string | null };
     for (const mode of ['honest', 'swap'] as const) {
       await page.locator('#dv-mode').selectOption(mode);
       await page.locator('#dv-start').click();
@@ -190,16 +225,24 @@ test.describe('displayed claims', () => {
       expect(r.codeOld).toBe(sixDigits(r.ePubTrue, r.nPubSeenByOld));
       expect(r.codeNew).toBe(sixDigits(r.ePubSeenByNew, r.nPubTrue));
       await expect(page.locator('#dv-code-old')).toHaveText(r.codeOld);
-      await expect(page.locator('#dv-code-new')).toHaveText(r.codeNew);
+      await expect(page.locator('#dv-code-new')).toHaveText(r.codeNew!);
       if (mode === 'honest') {
         expect(r.nPubSeenByOld).toBe(r.nPubTrue);
         expect(r.codeOld).toBe(r.codeNew);
         expect(r.sent).toEqual(expect.objectContaining({ newDeviceGot: true, serverGot: false }));
+        expect(r.comparison).toBe('authenticated');
       } else {
         expect(r.nPubSeenByOld).not.toBe(r.nPubTrue);
         expect(r.codeOld).not.toBe(r.codeNew);
         expect(r.sent).toEqual(expect.objectContaining({ newDeviceGot: true, serverGot: true }));
+        // Pressing "match" on codes that differ is an override, and the page says so.
+        expect(r.comparison).toBe('override');
+        await expect(page.locator('#dv-result .verdict')).toContainText('YOU OVERRODE THE COMPARISON');
       }
+      // The decision retired the session.
+      expect(r.state).toBe('sent');
+      await expect(page.locator('#dv-send')).toBeDisabled();
+      await expect(page.locator('#dv-session')).toHaveAttribute('data-state', 'sent');
     }
     // Stopping sends nothing.
     await page.locator('#dv-start').click();
@@ -208,10 +251,45 @@ test.describe('displayed claims', () => {
     expect((await raw<Run>(page, 'dv-raw')).sent).toBeNull();
   });
 
+  test('the lost-device ceremony FAIL-CLOSED: a server that opens a different key from its commitment is refused, and every session is single-use with a fresh key', async ({ page }) => {
+    await boot(page, 'dark');
+    await openTab(page, /The lost-device ceremony/);
+    type Run = { commitmentSeen: string; commitmentOk: boolean; ePubTrue: string; ePubSeenByNew: string; nPubSeenByOld: string; codeOld: string; codeNew: string | null; sent: unknown; state: string; status: string };
+    await page.locator('#dv-mode').selectOption('reopen');
+    await page.locator('#dv-start').click();
+    await expect(page.locator('#dv-result .verdict[data-verdict="commitment-mismatch"]')).toBeVisible();
+    const r = await raw<Run>(page, 'dv-raw');
+    // Recomputed here: the opened key's SHA-256 is not the commitment, so the new phone must refuse it.
+    expect(createHash('sha256').update(hex(r.ePubSeenByNew)).digest('hex')).not.toBe(r.commitmentSeen);
+    expect(onCurve(r.ePubSeenByNew)).toBe(true);
+    expect([r.commitmentOk, r.codeNew, r.sent, r.state, r.status]).toEqual([false, null, null, 'aborted', 'refused']);
+    expect(r.codeOld).toBe(sixDigits(r.ePubTrue, r.nPubSeenByOld));
+    await expect(page.locator('#dv-code-new')).toHaveAttribute('data-aborted', 'true');
+    await expect(page.locator('#dv-send')).toBeDisabled();
+    await expect(page.locator('#dv-stop')).toBeDisabled();
+    await expect(page.locator('#dv-session')).toHaveAttribute('data-state', 'aborted');
+    // Fresh sessions: each start draws a new ephemeral key; a decision retires the session.
+    await page.locator('#dv-mode').selectOption('honest');
+    await expect(page.locator('#dv-session')).toHaveAttribute('data-state', 'retired');
+    await expect(page.locator('#dv-result .verdict')).toHaveCount(0);
+    const keys = new Set<string>();
+    for (let i = 0; i < 2; i++) {
+      await page.locator('#dv-start').click();
+      await expect(page.locator('#dv-session')).toHaveAttribute('data-state', 'compare');
+      await expect(page.locator('#dv-send')).toBeEnabled();
+      await page.locator('#dv-stop').click();
+      await expect(page.locator('#dv-result .verdict[data-verdict="stopped"]')).toBeVisible();
+      await expect(page.locator('#dv-session')).toHaveAttribute('data-state', 'stopped');
+      await expect(page.locator('#dv-send')).toBeDisabled();
+      keys.add((await raw<Run>(page, 'dv-raw')).ePubTrue);
+    }
+    expect(keys.size).toBe(2);
+  });
+
   test('the lost phone: rotation shuts it out and spends the old code, re-checked with node:crypto; revoking alone does not', async ({ page }) => {
     await boot(page, 'dark');
     await openTab(page, /The lost-device ceremony/);
-    type Lost = { rotated: boolean; lostDeviceVaultKey: string; noteAfter: string; oldCode: string; newCode: string; salt: string; codeWrap: string };
+    type Lost = { rotated: boolean; lostDeviceVaultKey: string; noteBefore: string; thiefOpensOldCopy: boolean; noteAfter: string; oldCode: string; newCode: string; salt: string; codeWrap: string };
     for (const rotated of [true, false]) {
       await page.locator('#lost-rotate').setChecked(rotated);
       await page.locator('#lost-run').click();
@@ -222,6 +300,10 @@ test.describe('displayed claims', () => {
       const oldCodeOpens = gcmOpen(oldKek, hex(d.codeWrap), 'code') !== null;
       expect(lostOpens).toBe(!rotated);
       expect(oldCodeOpens).toBe(!rotated);
+      // Either way, the copy the lost phone already held still opens: rotation protects future ciphertext only.
+      expect(gcmOpen(hex(d.lostDeviceVaultKey), hex(d.noteBefore), 'note')).not.toBeNull();
+      expect(d.thiefOpensOldCopy).toBe(true);
+      await expect(page.locator('#lost-out [data-field="old-copy"]')).toContainText('not what was already copied');
       await expect(page.locator(`#lost-out .verdict[data-verdict="${rotated ? 'rotated' : 'lost-phone-still-opens'}"]`)).toBeVisible();
     }
   });
@@ -306,5 +388,23 @@ test.describe('displayed claims', () => {
     const off = await raw<Es>(page, 'es-raw');
     expect([off.escrow, off.route, off.breachKey, off.record.wraps.escrow]).toEqual([false, 'password-list', null, undefined]);
     await expect(out.locator('.negative-claim')).toHaveCount(0);
+  });
+
+  test('trust boundaries: a database theft that does not reach the escrow key steals the escrow wrap and cannot open it; the scans are labelled a fixture sanity check', async ({ page }) => {
+    await boot(page, 'dark');
+    await openTab(page, /End to end, until escrow/);
+    const out = page.locator('#es-out');
+    await page.locator('#es-mode').selectOption('custody');
+    await page.locator('#es-run').click();
+    await expect(out.locator('.verdict[data-verdict="all-checks-passed-vault-closed"]')).toBeVisible({ timeout: 60_000 });
+    type Es = { escrow: boolean; setting: string; record: Record_; vaultKey: string; stolenEscrowKey: string | null; route: string; breachKey: string | null };
+    const d = await raw<Es>(page, 'es-raw');
+    expect([d.escrow, d.setting, d.stolenEscrowKey, d.route, d.breachKey]).toEqual([true, 'separate', null, 'password-list', null]);
+    // The stolen database really holds an escrow wrap: it is the key's custody, not the wrap's absence, that keeps it shut.
+    expect(hex(d.record.wraps.escrow!).length).toBe(12 + 32 + 16);
+    await expect(out.locator('#es-checks [data-enforced="false"]')).toHaveCount(0);
+    await expect(out.locator('[data-field="stolen"]')).toContainText('separate events');
+    await expect(out.locator('.negative-claim')).toHaveCount(0);
+    await expect(out.locator('[data-field="scan-scope"]')).toContainText('not a proof that the record reveals nothing');
   });
 });

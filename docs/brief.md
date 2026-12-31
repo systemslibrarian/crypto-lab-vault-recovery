@@ -46,7 +46,7 @@ accessibility, README and deploy; this brief supplies only the lab-specific fact
 - Subtitle:          Recovery codes · trustees · escrow · the lost-device ceremony · offline guessing
 - One-liner:         An end-to-end-encrypted vault whose one key is wrapped five ways — a device key, a password through PBKDF2 or Argon2id, a 128-bit recovery code through HKDF, k-of-n Shamir shares for trustees, and optional server-held escrow — with each recovery path run for real, a new device enrolled by a verified key transfer, and the offline attack an attacker holding the server's database can mount on each wrap.
 - Concept to teach:  Recovery is a second way in, so it is part of the protocol's security. Every wrap of the vault key is a door; after a server breach the attacker can try every door it holds offline. A device wrap or trustee shares give it nothing to try, a 128-bit recovery code gives it 2^128 tries, a password gives it a dictionary whose cost is set by the KDF, and server-held escrow gives it the key.
-- Primitives/spec:   AES-256-GCM (WebCrypto; GCM spec test case 15), PBKDF2-HMAC-SHA256 (RFC 8018; RFC 7914 §11 vectors), Argon2id (RFC 9106 §5.3 vector; `@noble/hashes` 2.5.0), HKDF-SHA256 (RFC 5869 A.1), ECDH P-256 (WebCrypto; RFC 5903 §8.1 vector), Shamir secret sharing over GF(2^8) (Shamir 1979; field from FIPS 197), short authentication strings with a commitment (Vaudenay 2005).
+- Primitives/spec:   AES-256-GCM (WebCrypto; GCM spec test case 15), PBKDF2-HMAC-SHA256 (RFC 8018; RFC 7914 §11 vectors), Argon2id (RFC 9106 §5.3 vector; `@noble/hashes`, version pinned in `package.json`), HKDF-SHA256 (RFC 5869 A.1), ECDH P-256 (WebCrypto; RFC 5903 §8.1 vector), Shamir secret sharing over GF(2^8) (Shamir 1979; field from FIPS 197), short authentication strings with a commitment (Vaudenay 2005).
 - Level:             intermediate
 - Accent (--accent): #e6a4c8 (light audit palette #a3437a)
 - Favicon emoji:     🗝️
@@ -85,7 +85,12 @@ GitHub "About" line: Browser-based end-to-end-encrypted vault recovery — devic
    ephemeral key (SHA-256 of its public key), receives the new device's public key, opens the
    commitment, and both show a six-digit code: the first four bytes of SHA-256("vault-recovery sas
    v1" ‖ E_pub ‖ N_pub) as a big-endian integer mod 10^6. Committing first is what stops a relay
-   from searching for keys whose codes collide (Vaudenay 2005).
+   from searching for keys whose codes collide (the idea is Vaudenay 2005). *Amended 31 Dec 2026
+   (review V1):* Vaudenay's SAS-MCA protocol commits to random strings and compares their XOR, with an
+   extractable or equivocable commitment; this lab's hash variant is not that protocol, and his
+   theorem is not claimed for it. The page states its assumptions instead: an authentic comparison,
+   commit-before-open ordering, a fresh single-use session per attempt, one chance in 10^6 per
+   session for a relay, and retries that add up.
 
 ---
 
@@ -96,15 +101,22 @@ GitHub "About" line: Browser-based end-to-end-encrypted vault recovery — devic
 2. **What a password guess costs.** In-page known-answer tests; PBKDF2 and Argon2id timed per guess
    on this device; a wrong password refused by the GCM tag.
 3. **Recovery codes and trustees.** A 128-bit code typed back (a typo refused, strict parsing named);
-   k-of-n trustee shares: any k rebuild the key, k − 1 rebuild a wrong one that GCM refuses.
+   k-of-n trustee shares: any k rebuild the key; fewer than k distinct shares are refused by the
+   policy before interpolation (amended 31 Dec 2026, review V2), and a separate math aside shows k − 1
+   shares leave every key byte possible; a damaged share is refused as inconsistent beyond k, and by
+   the GCM tag at exactly k.
 4. **The lost-device ceremony.** Old device present: commitment, two codes, verified transfer; a
-   server that swaps keys makes the codes differ, and confirming anyway hands it the key. Old device
+   server that swaps keys makes the codes differ, and confirming anyway (an override) hands it the
+   key; a server that opens a key other than its commitment is refused by the new device; every
+   session is single-use (amended 31 Dec 2026, review V1). Old device
    lost: recover from code or trustees, enroll, revoke, and rotate — the lost device's old key fails
    on the rotated vault.
 5. **The server is breached.** The stolen record; a real dictionary attack on the password wrap
    under chosen KDF settings; the cost of each other wrap; a four-digit PIN behind a 10-guess counter
    versus the same record searched offline.
-6. **End to end, until escrow.** The §4.1d fixture.
+6. **End to end, until escrow.** The §4.1d fixture, plus a setting with the escrow key in separate
+   (modelled) custody, so that database theft and escrow-key compromise are shown as separate events
+   (amended 31 Dec 2026, review V3).
 7. **Challenge.** Recover a vault key from a stolen database within a work budget.
 
 Non-goals (said on the page and in the README): real HSMs or enclaves (the guess counter is a
@@ -124,16 +136,22 @@ hierarchies (see crypto-lab-envelope-kms), real networks, storage or persistence
 3. Every recovery verdict compares the recovered key with the vault key byte for byte and decrypts the
    note; no verdict is taken from a flag.
 4. The UI uses `crypto.getRandomValues`; tests inject seeded bytes; a test pins the default.
-5. Shamir combine rejects duplicate x, x = 0, and shares of different lengths.
+5. Shamir combine rejects duplicate x, x = 0, and shares of different lengths. Trustee recovery
+   enforces the policy before interpolating: k distinct shares, each with 1 ≤ x ≤ n and 32 bytes;
+   shares beyond k must lie on the polynomial through the first k.
 6. The recovery-code parser rejects wrong length, characters outside the Crockford alphabet and
    non-zero padding bits (the aliases I, L → 1 and O → 0 are accepted, as Crockford specifies).
-7. The new device refuses an opened key that does not match the commitment.
+7. The new device refuses an opened key that does not match the commitment, and shows no code. The
+   old device sends only on an explicit "the codes match"; any decision retires the session, and a
+   retired session refuses every later call.
 
 ## EDGE CASES (each fails closed with a named message)
 
 Wrong password, mistyped recovery code, a code of the wrong length or alphabet, fewer than k trustee
-shares, a duplicated trustee, a commitment mismatch, codes that differ, a vault rotated after the
-device was lost, a PIN record locked after 10 wrong tries, an empty password.
+shares, a duplicated trustee, a malformed share (x outside 1..n, wrong length), inconsistent shares
+beyond k, a commitment mismatch, a decision that is not an explicit confirmation, a second decision
+on a retired session, codes that differ, a vault rotated after the device was lost, a PIN record
+locked after 10 wrong tries, an empty password.
 
 ## EXTENSION SEAMS (marked `// [extension] point`, not built)
 
@@ -170,6 +188,18 @@ multiply; reproduced in the tests by a second route):
   256-entry guess list, the password uniform over it): fast-kdf (c = 1,000) affords all 256 → success
   1; slow-kdf (c = 100,000) affords 10 → success 10/256; random-password (72-bit random password) →
   0 for any list-searching program (at most 1,048/2^72 for any program); escrow → 1 with no guesses.
+- **K. Ceremony fail-closed paths** (added 31 Dec 2026, review V1), from the protocol's rules: a
+  relay that opens a key whose SHA-256 (recomputed with node:crypto in the test) is not the
+  commitment → the new device shows no code and every decision is refused; any decision other than
+  the literal "codes-match" sends nothing; after one decision every later decision is refused, and
+  two racing decisions send once; two sessions draw two different ephemeral keys.
+- **L. Trustee policy** (added 31 Dec 2026, review V2), from the policy "k distinct well-formed
+  shares", with k = 3, n = 5: shares {1,2}, {5,3} and {4} → refused before interpolation; {4,1,5} →
+  opened; {1,1,2} and {1, (x = 1 with share 2's bytes), 3} → duplicate; x = 0, x = 6, x = 1.5 or a
+  31-byte share → malformed; four shares with one byte flipped in any one → inconsistent; three shares
+  with one byte flipped → interpolated, refused by the GCM tag.
+- **M. Custody** (added 31 Dec 2026, review V3): escrow on, key in separate custody → the stolen
+  record holds a 60-byte escrow wrap (12 + 32 + 16), the breach holds no escrow key and opens nothing.
 
 ## MUTATIONS (each breaks the mechanism behind a verdict)
 
@@ -179,7 +209,11 @@ padding; GF(2^8) reduced by the wrong polynomial; Shamir interpolation with a wr
 combine accepting a duplicate trustee; the six-digit code computed from one key only; the old phone
 wrapping to the true key despite a swap; rotation that keeps the old vault key; the dictionary
 attack skipping an entry; the PIN counter never locking; the breach not reaching the escrow key;
-the negative-claim text removed; a check inside the fixture switched off. For the Challenge: the
+the negative-claim text removed; a check inside the fixture switched off. Added 31 Dec 2026 (review):
+the commitment check bypassed; a send without explicit confirmation; a session not retired; the
+threshold policy, the duplicate check, the consistency check or the x ≤ n check removed; the breach
+reaching an escrow key in separate custody; the lost phone's old copy tested against the rotated
+ciphertext. For the Challenge: the
 scorer inverted, the budget unenforced or uncharged, guesses derived at the wrong count, escrow on
 the wrong exercise or opening under any key, the password not the drawn rank, sticky failure
 forgotten, malformed answers or guesses accepted, an answer before the breach, and secrets not from
