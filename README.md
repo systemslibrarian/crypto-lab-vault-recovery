@@ -69,7 +69,13 @@ npm run test:student-mutations
 
 ## Build & Verify
 
-COUNTS
+- **Unit tests (Vitest): 31 tests in 5 files** — the six published vectors (RFC 7914 §11 PBKDF2-HMAC-SHA256 ×2, both longer than one SHA-256 block; RFC 9106 §5.3 Argon2id; RFC 5869 A.1 HKDF; GCM specification test case 15, a four-block AES-256-GCM plaintext; RFC 5903 §8.1 ECDH P-256); recovery-code encodings, strict parsing and the HKDF KEK against values computed by a separate script; GF(2^8) against FIPS 197 §4.2 and a second multiplication; Shamir's worked example, any k of n and the 256 candidates left by k − 1; every recovery path and every named refusal; rotation; the six-digit code and commitment for RFC 5903's keys; honest and swapping relays; the dictionary attack's rank; the PIN guard and the offline PIN search; the Challenge game, its predictions per rank, its fail-closed paths and its shared fixtures; the randomness default; the reading list.
+- **Native Python kit: 14 tests** — the page's WebCrypto PBKDF2 keys rederived with `hashlib`, the guess list, eight of the page's games replayed call by call through the kit's programs, the worked program and control, an oracle that offers `breach`, `guess` and `open_escrow` and nothing else in a separate process, caught misuse, answers sent as on the page, async programs, exit, the 4-second limit and the `run_game.py` command. Passes on Python 3.13 and 3.14.
+- **Claims suite (Playwright): 23 tests** — eight displayed-claim tests that re-derive the page from the evidence each exhibit publishes (every wrap reopened with node:crypto PBKDF2, HKDF and AES-256-GCM; recovery codes decoded and Shamir shares re-interpolated with code written in the test; the KAT rows against their published values; the six-digit codes and commitments recomputed from the printed public keys; rotation re-checked; the cracked password's rank from the guess-list rule; the PIN search; the negative-claim fixture), the reading section, and fourteen Challenge tests (identity, exact runs 1, 0, 1, fail-closed paths, lifecycle, sharing and accessibility states).
+- **Accessibility gate (Playwright + axe-core): 4 tests** — dark and light, 1280px and 380px, every exhibit driven through its error and warning states, zero WCAG 2.1 A/AA violations, plus the gate's own contrast, non-text-contrast, control-name, reflow and focus oracles.
+- **Maintenance (node --test): 20 tests** — 12 deploy-pipeline and hygiene controls, 2 publish-request checks and 6 runner-pin checks.
+- **Mutations (§4.1c): 17 of 17 killed** by `scripts/mutate.mjs` (record in `mutations/observed.json`) and **12 of 12** by `mutations/check-student-challenge.mjs` (record in `docs/evidence/student-challenge-mutations.json`). Each is a concrete patch to the source that must build, must change the bundle, and must fail its named test.
+- **Size budget:** initial JS about 27 kB gzip of 35; the Challenge loads separately on first use.
 
 ## Claim-to-evidence table
 
