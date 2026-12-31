@@ -1,0 +1,140 @@
+{
+  "checkedUtc": "2026-12-31",
+  "scope": "Bibliographic checks for every DOI in src/reading.json: each DOI resolves in OpenAlex (records below) with the cited title, year and pages; authors in the citations follow Crossref, also queried on 2026-12-31 (Crossref lists RFC 8018 as B. Kaliski and A. Rusch, without the editor K. Moriarty; OpenAlex records for the RFCs carry no pages). All seven DOIs are in the owner's Master Catalog, with the Paper IDs given in src/reading.json. The five sources without a DOI were fetched from their official pages on 2026-12-31 and the facts the lab states from them were checked there.",
+  "records": [
+    {
+      "doi": "10.17487/RFC8018",
+      "title": "PKCS #5: Password-Based Cryptography Specification Version 2.1",
+      "authors": [
+        "Burton S. Kaliski",
+        "A. Rusch"
+      ],
+      "year": 2017,
+      "venue": null,
+      "pages": null,
+      "openalex": "https://openalex.org/W2916399511",
+      "checkedUtc": "2026-12-31"
+    },
+    {
+      "doi": "10.17487/RFC9106",
+      "title": "Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications",
+      "authors": [
+        "Alex Biryukov",
+        "Dumitru-Daniel Dinu",
+        "Dmitry Khovratovich",
+        "Simon Josefsson"
+      ],
+      "year": 2021,
+      "venue": null,
+      "pages": null,
+      "openalex": "https://openalex.org/W3198445466",
+      "checkedUtc": "2026-12-31"
+    },
+    {
+      "doi": "10.17487/RFC5869",
+      "title": "HMAC-based Extract-and-Expand Key Derivation Function (HKDF)",
+      "authors": [
+        "Hugo Krawczyk",
+        "Pasi Eronen"
+      ],
+      "year": 2010,
+      "venue": null,
+      "pages": null,
+      "openalex": "https://openalex.org/W2270478131",
+      "checkedUtc": "2026-12-31"
+    },
+    {
+      "doi": "10.1145/359168.359176",
+      "title": "How to share a secret",
+      "authors": [
+        "Adi Shamir"
+      ],
+      "year": 1979,
+      "venue": "Communications of the ACM",
+      "pages": "612–613",
+      "openalex": "https://openalex.org/W2141420453",
+      "checkedUtc": "2026-12-31"
+    },
+    {
+      "doi": "10.1007/11535218_19",
+      "title": "Secure Communications over Insecure Channels Based on Short Authenticated Strings",
+      "authors": [
+        "Serge Vaudenay"
+      ],
+      "year": 2005,
+      "venue": "Lecture Notes in Computer Science",
+      "pages": "309–326",
+      "openalex": "https://openalex.org/W1572503422",
+      "checkedUtc": "2026-12-31"
+    },
+    {
+      "doi": "10.1109/SP.2012.49",
+      "title": "The Science of Guessing: Analyzing an Anonymized Corpus of 70 Million Passwords",
+      "authors": [
+        "Joseph Bonneau"
+      ],
+      "year": 2012,
+      "venue": "IEEE Symposium on Security and Privacy (S&P)",
+      "pages": "538–552",
+      "openalex": "https://openalex.org/W2048755632",
+      "checkedUtc": "2026-12-31"
+    },
+    {
+      "doi": "10.1093/cybsec/tyv009",
+      "title": "Keys under doormats: mandating insecurity by requiring government access to all data and communications",
+      "authors": [
+        "Harold Abelson",
+        "Ross J. Anderson",
+        "Steven M. Bellovin",
+        "Josh Benaloh",
+        "Matt Blaze",
+        "Whitfield Diffie",
+        "John Gilmore",
+        "Matthew Green",
+        "Susan Landau",
+        "Peter G. Neumann",
+        "Ronald L. Rivest",
+        "Jeffrey I. Schiller",
+        "Bruce Schneier",
+        "Michael A. Specter",
+        "Daniel J. Weitzner"
+      ],
+      "year": 2015,
+      "venue": "Journal of Cybersecurity",
+      "pages": "tyv009–tyv009",
+      "openalex": "https://openalex.org/W2143869283",
+      "checkedUtc": "2026-12-31"
+    }
+  ],
+  "officialSources": [
+    {
+      "url": "https://support.apple.com/guide/security/advanced-data-protection-for-icloud-sec973254c5f/web",
+      "checked": "2026-12-31",
+      "facts": "Turning on Advanced Data Protection has the device ask Apple to delete the service keys Apple could use; recovery requires a recovery contact or recovery key."
+    },
+    {
+      "url": "https://support.1password.com/secret-key-security/",
+      "title": "About your Secret Key | 1Password Support",
+      "checked": "2026-12-31",
+      "facts": "The Secret Key has 128 bits of entropy, is combined with the account password, and is never sent to 1Password."
+    },
+    {
+      "url": "https://support.apple.com/guide/security/escrow-security-for-icloud-keychain-sec3e341e75d/web",
+      "checked": "2026-12-31",
+      "facts": "HSM clusters guard escrow records; the escrow service allows only 10 attempts; after the 10th failed attempt the HSM cluster destroys the escrow record."
+    },
+    {
+      "url": "https://signal.org/blog/secure-value-recovery/",
+      "title": "Technology Preview for secure value recovery",
+      "date": "2019-12-19",
+      "checked": "2026-12-31",
+      "facts": "Clients stretch the PIN or passphrase with Argon2; an SGX enclave can enforce a maximum failed guess count; without it, an attacker with access to the service could run an offline brute-force attack."
+    },
+    {
+      "url": "https://www.whatsapp.com/security/WhatsApp_Security_Encrypted_Backups_Whitepaper.pdf",
+      "version": "Version 1, originally published 10 September 2021",
+      "checked": "2026-12-31",
+      "facts": "An HSM-based Backup Key Vault stores per-user encryption keys behind a user password; users may use a 64-digit encryption key instead; the key becomes inaccessible after a certain number of unsuccessful attempts (no number given)."
+    }
+  ]
+}

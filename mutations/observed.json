@@ -1,0 +1,196 @@
+{
+  "ranAt": "2026-12-31T20:00:12.192Z",
+  "baselineBundle": "cc2902a25b8c49a6707ca825e5ce7626",
+  "restoredBundleMatches": true,
+  "killed": 17,
+  "total": 17,
+  "records": [
+    {
+      "id": "M01",
+      "what": "PBKDF2 runs at most 1,000 iterations whatever the record says (the vault and the breach)",
+      "file": "src/vault/kdf.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"one key, five wraps: every wrap reopened with node:crypto\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:83:3 › displayed claims › one key, five wraps: every wrap reopened with node:crypto and the trustee shares re-interpolated outside the page (970ms)"
+    },
+    {
+      "id": "M02",
+      "what": "Argon2id drops its associated data",
+      "file": "src/vault/kdf.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"what a guess costs: every known-answer row matches\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:117:3 › displayed claims › what a guess costs: every known-answer row matches the value printed in its source (30.9s)"
+    },
+    {
+      "id": "M03",
+      "what": "the recovery-code KEK uses a different HKDF info string",
+      "file": "src/vault/code.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"codes and trustees: the code decodes outside the page\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:139:3 › displayed claims › codes and trustees: the code decodes outside the page and opens its wrap; a typo and a malformed code are refused; k − 1 shares leave all 256 values (930ms)"
+    },
+    {
+      "id": "M04",
+      "what": "the recovery code is encoded without its two padding bits",
+      "file": "src/vault/code.ts",
+      "owner": "npx vitest run -t \"encodes 00…0f and 16 × ff\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/vault/vault.test.ts > Recovery codes (check F, H) > encodes 00…0f and 16 × ff as computed by a separate script, and round-trips"
+    },
+    {
+      "id": "M05",
+      "what": "the code parser accepts non-zero padding bits",
+      "file": "src/vault/code.ts",
+      "owner": "npx vitest run -t \"FAIL-CLOSED: wrong length, a letter outside the alphabet and non-zero padding bits\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "× FAIL-CLOSED: wrong length, a letter outside the alphabet and non-zero padding bits are refused; I, L and O are read as 1, 1 and 0 8ms"
+    },
+    {
+      "id": "M06",
+      "what": "GF(2^8) reduces by the wrong polynomial",
+      "file": "src/vault/shamir.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"one key, five wraps: every wrap reopened with node:crypto\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:83:3 › displayed claims › one key, five wraps: every wrap reopened with node:crypto and the trustee shares re-interpolated outside the page (1.6s)"
+    },
+    {
+      "id": "M07",
+      "what": "Lagrange interpolation with a wrong denominator",
+      "file": "src/vault/shamir.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"codes and trustees: the code decodes outside the page\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:139:3 › displayed claims › codes and trustees: the code decodes outside the page and opens its wrap; a typo and a malformed code are refused; k − 1 shares leave all 256 values (30.9s)"
+    },
+    {
+      "id": "M08",
+      "what": "combine accepts the same trustee twice",
+      "file": "src/vault/shamir.ts",
+      "owner": "npx vitest run -t \"FAIL-CLOSED: duplicate trustees, x = 0 and unequal lengths are refused\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "× FAIL-CLOSED: duplicate trustees, x = 0 and unequal lengths are refused 12ms"
+    },
+    {
+      "id": "M09",
+      "what": "the six-digit code hashes the old phone’s key only",
+      "file": "src/vault/ceremony.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the lost-device ceremony: the codes are recomputed from the printed keys\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:177:3 › displayed claims › the lost-device ceremony: the codes are recomputed from the printed keys; a swapped key changes them and sending anyway gives the server the key (928ms)"
+    },
+    {
+      "id": "M10",
+      "what": "the old phone wraps to the true new key even when the server swapped it (the relay is never fooled)",
+      "file": "src/vault/ceremony.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the lost-device ceremony: the codes are recomputed from the printed keys\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:177:3 › displayed claims › the lost-device ceremony: the codes are recomputed from the printed keys; a swapped key changes them and sending anyway gives the server the key (6.0s)"
+    },
+    {
+      "id": "M11",
+      "what": "rotation keeps the old vault key",
+      "file": "src/vault/vault.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the lost phone: rotation shuts it out\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:211:3 › displayed claims › the lost phone: rotation shuts it out and spends the old code, re-checked with node:crypto; revoking alone does not (989ms)"
+    },
+    {
+      "id": "M12",
+      "what": "the dictionary attack skips the first entry of the list",
+      "file": "src/vault/breach.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the breach: the password is found at the rank the guess-list rule gives\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:229:3 › displayed claims › the breach: the password is found at the rank the guess-list rule gives, and node:crypto opens the stolen wrap with it; the PIN search ends at PIN + 1 tries (1.0s)"
+    },
+    {
+      "id": "M13",
+      "what": "the PIN guard never locks",
+      "file": "src/vault/breach.ts",
+      "owner": "npx vitest run -t \"a PIN guard: ten wrong PINs destroy the record\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/vault/vault.test.ts > The breach > a PIN guard: ten wrong PINs destroy the record; the stolen record falls to a search of at most 10,000 PINs"
+    },
+    {
+      "id": "M14",
+      "what": "the breach does not reach the escrow key (the fixture’s breach opens nothing)",
+      "file": "src/vault/fixture.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the negative claim: every end-to-end check passes\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:279:3 › displayed claims › the negative claim: every end-to-end check passes and the breach opens the vault through the escrow wrap (1.0m)"
+    },
+    {
+      "id": "M15",
+      "what": "negative-claim statement removed from the fixture (§4.1d bite, assertion 3)",
+      "file": "src/ui/escrowPanel.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the negative claim: every end-to-end check passes\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:279:3 › displayed claims › the negative claim: every end-to-end check passes and the breach opens the vault through the escrow wrap (6.1s)"
+    },
+    {
+      "id": "M16",
+      "what": "a check inside the fixture not enforced: the note’s seal (§4.1d bite, assertion 2)",
+      "file": "src/vault/fixture.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the negative claim: every end-to-end check passes\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:279:3 › displayed claims › the negative claim: every end-to-end check passes and the breach opens the vault through the escrow wrap (1.0m)"
+    },
+    {
+      "id": "M17",
+      "what": "gate bite: muted text token darkened below 4.5:1",
+      "file": "src/style.css",
+      "owner": "npx playwright test --project=a11y --retries=0 -g \"dark theme$\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [a11y] › e2e/a11y.spec.ts:25:3 › no WCAG A/AA violations in dark theme (1.9s)"
+    }
+  ]
+}

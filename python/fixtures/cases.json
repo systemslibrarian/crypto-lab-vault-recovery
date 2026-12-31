@@ -1,0 +1,4445 @@
+{
+ "kdf": [
+  {
+   "password": "sunshine2024",
+   "salt": "73616c7420666f722073756e7368696e",
+   "iterations": 1000,
+   "kek": "3834ce7c4ede53c2c5509ebc7a1f3839ed7f19d92edf80d3b2d3af0fbca0769c"
+  },
+  {
+   "password": "monkey",
+   "salt": "73616c7420666f72206d6f6e6b6579",
+   "iterations": 100000,
+   "kek": "c0644efd17fbfaed6d6471e8e95ce935cf4f2631557e2e10f94ac239db3401fe"
+  },
+  {
+   "password": "qR7-vX2_Lm9pT4wZ",
+   "salt": "73616c7420666f72207152372d765832",
+   "iterations": 1,
+   "kek": "6e6e5a9f67d9a4d3e6bf923829d3a09aa0ba03a2473883d6db60b3eb74a9ca37"
+  }
+ ],
+ "guessList": [
+  "password",
+  "qwerty",
+  "dragon",
+  "monkey",
+  "letmein",
+  "sunshine",
+  "princess",
+  "football",
+  "iloveyou",
+  "shadow",
+  "master",
+  "welcome",
+  "baseball",
+  "superman",
+  "trustno1",
+  "flower",
+  "password1",
+  "qwerty1",
+  "dragon1",
+  "monkey1",
+  "letmein1",
+  "sunshine1",
+  "princess1",
+  "football1",
+  "iloveyou1",
+  "shadow1",
+  "master1",
+  "welcome1",
+  "baseball1",
+  "superman1",
+  "trustno11",
+  "flower1",
+  "password123",
+  "qwerty123",
+  "dragon123",
+  "monkey123",
+  "letmein123",
+  "sunshine123",
+  "princess123",
+  "football123",
+  "iloveyou123",
+  "shadow123",
+  "master123",
+  "welcome123",
+  "baseball123",
+  "superman123",
+  "trustno1123",
+  "flower123",
+  "password!",
+  "qwerty!",
+  "dragon!",
+  "monkey!",
+  "letmein!",
+  "sunshine!",
+  "princess!",
+  "football!",
+  "iloveyou!",
+  "shadow!",
+  "master!",
+  "welcome!",
+  "baseball!",
+  "superman!",
+  "trustno1!",
+  "flower!",
+  "password12",
+  "qwerty12",
+  "dragon12",
+  "monkey12",
+  "letmein12",
+  "sunshine12",
+  "princess12",
+  "football12",
+  "iloveyou12",
+  "shadow12",
+  "master12",
+  "welcome12",
+  "baseball12",
+  "superman12",
+  "trustno112",
+  "flower12",
+  "password2024",
+  "qwerty2024",
+  "dragon2024",
+  "monkey2024",
+  "letmein2024",
+  "sunshine2024",
+  "princess2024",
+  "football2024",
+  "iloveyou2024",
+  "shadow2024",
+  "master2024",
+  "welcome2024",
+  "baseball2024",
+  "superman2024",
+  "trustno12024",
+  "flower2024",
+  "password1!",
+  "qwerty1!",
+  "dragon1!",
+  "monkey1!",
+  "letmein1!",
+  "sunshine1!",
+  "princess1!",
+  "football1!",
+  "iloveyou1!",
+  "shadow1!",
+  "master1!",
+  "welcome1!",
+  "baseball1!",
+  "superman1!",
+  "trustno11!",
+  "flower1!",
+  "password01",
+  "qwerty01",
+  "dragon01",
+  "monkey01",
+  "letmein01",
+  "sunshine01",
+  "princess01",
+  "football01",
+  "iloveyou01",
+  "shadow01",
+  "master01",
+  "welcome01",
+  "baseball01",
+  "superman01",
+  "trustno101",
+  "flower01",
+  "password2025",
+  "qwerty2025",
+  "dragon2025",
+  "monkey2025",
+  "letmein2025",
+  "sunshine2025",
+  "princess2025",
+  "football2025",
+  "iloveyou2025",
+  "shadow2025",
+  "master2025",
+  "welcome2025",
+  "baseball2025",
+  "superman2025",
+  "trustno12025",
+  "flower2025",
+  "password99",
+  "qwerty99",
+  "dragon99",
+  "monkey99",
+  "letmein99",
+  "sunshine99",
+  "princess99",
+  "football99",
+  "iloveyou99",
+  "shadow99",
+  "master99",
+  "welcome99",
+  "baseball99",
+  "superman99",
+  "trustno199",
+  "flower99",
+  "password#1",
+  "qwerty#1",
+  "dragon#1",
+  "monkey#1",
+  "letmein#1",
+  "sunshine#1",
+  "princess#1",
+  "football#1",
+  "iloveyou#1",
+  "shadow#1",
+  "master#1",
+  "welcome#1",
+  "baseball#1",
+  "superman#1",
+  "trustno1#1",
+  "flower#1",
+  "password007",
+  "qwerty007",
+  "dragon007",
+  "monkey007",
+  "letmein007",
+  "sunshine007",
+  "princess007",
+  "football007",
+  "iloveyou007",
+  "shadow007",
+  "master007",
+  "welcome007",
+  "baseball007",
+  "superman007",
+  "trustno1007",
+  "flower007",
+  "password2026",
+  "qwerty2026",
+  "dragon2026",
+  "monkey2026",
+  "letmein2026",
+  "sunshine2026",
+  "princess2026",
+  "football2026",
+  "iloveyou2026",
+  "shadow2026",
+  "master2026",
+  "welcome2026",
+  "baseball2026",
+  "superman2026",
+  "trustno12026",
+  "flower2026",
+  "password?",
+  "qwerty?",
+  "dragon?",
+  "monkey?",
+  "letmein?",
+  "sunshine?",
+  "princess?",
+  "football?",
+  "iloveyou?",
+  "shadow?",
+  "master?",
+  "welcome?",
+  "baseball?",
+  "superman?",
+  "trustno1?",
+  "flower?",
+  "password69",
+  "qwerty69",
+  "dragon69",
+  "monkey69",
+  "letmein69",
+  "sunshine69",
+  "princess69",
+  "football69",
+  "iloveyou69",
+  "shadow69",
+  "master69",
+  "welcome69",
+  "baseball69",
+  "superman69",
+  "trustno169",
+  "flower69",
+  "password11",
+  "qwerty11",
+  "dragon11",
+  "monkey11",
+  "letmein11",
+  "sunshine11",
+  "princess11",
+  "football11",
+  "iloveyou11",
+  "shadow11",
+  "master11",
+  "welcome11",
+  "baseball11",
+  "superman11",
+  "trustno111",
+  "flower11"
+ ],
+ "games": [
+  {
+   "exercise": "fast-kdf",
+   "bytes": "03bad7f4112e4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbcd9f613304d6a87a4c1",
+   "password": "monkey",
+   "vaultKey": "e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c69",
+   "kek": "b27af446371e596882d070070140bddcb0eb1bfc1d1228be36c8a4ce131826f9",
+   "worked": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 1000,
+        "salt": {
+         "hex": "1633506d8aa7c4e1fe1b3855728facc9"
+        }
+       },
+       "passwordWrap": {
+        "hex": "86a3c0ddfa1734516e8ba8c55090f4bccd88f65c36681f0f52924aab5185654f396d8fcc6472517652fe1279e07339e4102d576f5bd29ab197a4c40b"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     },
+     {
+      "method": "guess",
+      "argument": "password",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey",
+      "result": {
+       "hex": "e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c69"
+      }
+     }
+    ],
+    "answer": "e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c69",
+    "won": true
+   },
+   "control": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 1000,
+        "salt": {
+         "hex": "1633506d8aa7c4e1fe1b3855728facc9"
+        }
+       },
+       "passwordWrap": {
+        "hex": "86a3c0ddfa1734516e8ba8c55090f4bccd88f65c36681f0f52924aab5185654f396d8fcc6472517652fe1279e07339e4102d576f5bd29ab197a4c40b"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     }
+    ],
+    "answer": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "won": false
+   }
+  },
+  {
+   "exercise": "fast-kdf",
+   "bytes": "c81f3c597693b0cdea0724415e7b98b5d2ef0c294663809dbad7f4112e4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec0926",
+   "password": "iloveyou2026",
+   "vaultKey": "4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ce",
+   "kek": "1ddcb145d89d9b3122045ca083b0225764b3fd3fcbdcff751cfbf6142f134c28",
+   "worked": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 1000,
+        "salt": {
+         "hex": "7b98b5d2ef0c294663809dbad7f4112e"
+        }
+       },
+       "passwordWrap": {
+        "hex": "eb0825425f7c99b6d3f00d2a870c42ea6efa9854d3fd96be253565567408d916fd35b730ee8746a57ec9932ac16498f1f1004b2c636ae1ed2b6c54c9"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     },
+     {
+      "method": "guess",
+      "argument": "password",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno112",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno12024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno11!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno101",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno12025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno199",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2026",
+      "result": {
+       "hex": "4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ce"
+      }
+     }
+    ],
+    "answer": "4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ce",
+    "won": true
+   },
+   "control": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 1000,
+        "salt": {
+         "hex": "7b98b5d2ef0c294663809dbad7f4112e"
+        }
+       },
+       "passwordWrap": {
+        "hex": "eb0825425f7c99b6d3f00d2a870c42ea6efa9854d3fd96be253565567408d916fd35b730ee8746a57ec9932ac16498f1f1004b2c636ae1ed2b6c54c9"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     }
+    ],
+    "answer": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "won": false
+   }
+  },
+  {
+   "exercise": "slow-kdf",
+   "bytes": "03bad7f4112e4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbcd9f613304d6a87a4c1",
+   "password": "monkey",
+   "vaultKey": "e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c69",
+   "kek": "5cdf0c7afff2605ec2ad823294ac7f1bcc180e5a95b49ef47fadaf97abadc466",
+   "worked": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 100000,
+        "salt": {
+         "hex": "1633506d8aa7c4e1fe1b3855728facc9"
+        }
+       },
+       "passwordWrap": {
+        "hex": "86a3c0ddfa1734516e8ba8c563a31c1447b8545d0ee98dabc19212359a5302e9b2b8ee2a7fd1f3b96cdff5d3d9a3d7431e72ebd348ba621298a78948"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     },
+     {
+      "method": "guess",
+      "argument": "password",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey",
+      "result": {
+       "hex": "e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c69"
+      }
+     }
+    ],
+    "answer": "e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c69",
+    "won": true
+   },
+   "control": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 100000,
+        "salt": {
+         "hex": "1633506d8aa7c4e1fe1b3855728facc9"
+        }
+       },
+       "passwordWrap": {
+        "hex": "86a3c0ddfa1734516e8ba8c563a31c1447b8545d0ee98dabc19212359a5302e9b2b8ee2a7fd1f3b96cdff5d3d9a3d7431e72ebd348ba621298a78948"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     }
+    ],
+    "answer": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "won": false
+   }
+  },
+  {
+   "exercise": "slow-kdf",
+   "bytes": "c81f3c597693b0cdea0724415e7b98b5d2ef0c294663809dbad7f4112e4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec0926",
+   "password": "iloveyou2026",
+   "vaultKey": "4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ce",
+   "kek": "7be8e82bd882287f994e4e48e14d9fc1983a09e737babf6fb725d31b4cf1ec42",
+   "worked": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 100000,
+        "salt": {
+         "hex": "7b98b5d2ef0c294663809dbad7f4112e"
+        }
+       },
+       "passwordWrap": {
+        "hex": "eb0825425f7c99b6d3f00d2a7d90766fbca80efe4d92794b0e50b131f2aa8987926a3dfc47b3249976663ebd8d1898198f8969e430898020a3a56576"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     },
+     {
+      "method": "guess",
+      "argument": "password",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow",
+      "result": null
+     }
+    ],
+    "answer": "0000000000000000000000000000000000000000000000000000000000000000",
+    "won": false
+   },
+   "control": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 100000,
+        "salt": {
+         "hex": "7b98b5d2ef0c294663809dbad7f4112e"
+        }
+       },
+       "passwordWrap": {
+        "hex": "eb0825425f7c99b6d3f00d2a7d90766fbca80efe4d92794b0e50b131f2aa8987926a3dfc47b3249976663ebd8d1898198f8969e430898020a3a56576"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     }
+    ],
+    "answer": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "won": false
+   }
+  },
+  {
+   "exercise": "random-password",
+   "bytes": "03eb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbcd9f613304d6a87a4c1defb1835526f8ca9c6e3001d3a577491aecbe805223f5c7996b3d0ed0a2744617e9bb8d5f2",
+   "password": "rIlCf8Z2TwNq",
+   "vaultKey": "1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec092643607d9a",
+   "kek": "5da006e81f1ddcaf70fe9ee9e2f55fa38f89814371102ccf1e277f27cb305803",
+   "worked": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 1000,
+        "salt": {
+         "hex": "4764819ebbd8f5122f4c6986a3c0ddfa"
+        }
+       },
+       "passwordWrap": {
+        "hex": "b7d4f10e2b4865829fbcd9f6946e2cb82b53b94a114e6b09e43a73848ae0ef95a5daa5a9c6d3c5df45239c30b0f82f0abb8d5101091ccb59465ac0cd"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     },
+     {
+      "method": "guess",
+      "argument": "password",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno112",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno12024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno11!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno101",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno12025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno199",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno12026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno169",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno111",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower11",
+      "result": null
+     }
+    ],
+    "answer": "0000000000000000000000000000000000000000000000000000000000000000",
+    "won": false
+   },
+   "control": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 1000,
+        "salt": {
+         "hex": "4764819ebbd8f5122f4c6986a3c0ddfa"
+        }
+       },
+       "passwordWrap": {
+        "hex": "b7d4f10e2b4865829fbcd9f6946e2cb82b53b94a114e6b09e43a73848ae0ef95a5daa5a9c6d3c5df45239c30b0f82f0abb8d5101091ccb59465ac0cd"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     }
+    ],
+    "answer": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "won": false
+   }
+  },
+  {
+   "exercise": "random-password",
+   "bytes": "c8506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbcd9f613304d6a87a4c1defb1835526f8ca9c6e3001d3a57",
+   "password": "QtKnEh-b4VyP",
+   "vaultKey": "7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff",
+   "kek": "059d5d9cdb6b74dbb06806d1354110e02e10c9c1515c9ebb9fcc43c1d49632dd",
+   "worked": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 1000,
+        "salt": {
+         "hex": "acc9e603203d5a7794b1ceeb0825425f"
+        }
+       },
+       "passwordWrap": {
+        "hex": "1c39567390adcae704213e5b252603b99da1908e78449796b828dc7189b65db58356a34c9e9d22b689641d15f153dc96908b8e656edda3bc337f405e"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     },
+     {
+      "method": "guess",
+      "argument": "password",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower123",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno112",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower12",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno12024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower2024",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno11!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower1!",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno101",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower01",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno12025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower2025",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno199",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower99",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower#1",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower007",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno12026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower2026",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno1?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower?",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno169",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower69",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "password11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "qwerty11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "dragon11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "monkey11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "letmein11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "sunshine11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "princess11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "football11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "iloveyou11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "shadow11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "master11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "welcome11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "baseball11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "superman11",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "trustno111",
+      "result": null
+     },
+     {
+      "method": "guess",
+      "argument": "flower11",
+      "result": null
+     }
+    ],
+    "answer": "0000000000000000000000000000000000000000000000000000000000000000",
+    "won": false
+   },
+   "control": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 1000,
+        "salt": {
+         "hex": "acc9e603203d5a7794b1ceeb0825425f"
+        }
+       },
+       "passwordWrap": {
+        "hex": "1c39567390adcae704213e5b252603b99da1908e78449796b828dc7189b65db58356a34c9e9d22b689641d15f153dc96908b8e656edda3bc337f405e"
+       },
+       "escrow": null,
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     }
+    ],
+    "answer": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "won": false
+   }
+  },
+  {
+   "exercise": "escrow",
+   "bytes": "03acc9e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbcd9f613304d6a87a4c1defb1835526f8ca9c6e3001d3a577491aecbe805223f5c7996b3",
+   "password": "sJmDg9a3UxOr",
+   "vaultKey": "d8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b",
+   "kek": "9e206a4bcd443dfb83f7e14509995c615552373425f241cda99ed9aa2158cc52",
+   "worked": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 100000,
+        "salt": {
+         "hex": "0825425f7c99b6d3f00d2a4764819ebb"
+        }
+       },
+       "passwordWrap": {
+        "hex": "7895b2cfec092643607d9ab733d8f05981d22f6c43d02577c4b3cd403082a6bfb502e8a176db1b4ee7f8c6224c264dd95848ce785a51eaa1557b39f0"
+       },
+       "escrow": {
+        "wrapped": {
+         "hex": "7491aecbe805223f5c7996b307fb0a3effc57840663f951acd114814261cf7fbdee21411e7a6a4575f7aadfeb5bc65def4d4d61dc635ba5a4ee9d56b"
+        },
+        "key": {
+         "hex": "d4f10e2b4865829fbcd9f613304d6a87a4c1defb1835526f8ca9c6e3001d3a57"
+        }
+       },
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     },
+     {
+      "method": "open_escrow",
+      "argument": {
+       "hex": "d4f10e2b4865829fbcd9f613304d6a87a4c1defb1835526f8ca9c6e3001d3a57"
+      },
+      "result": {
+       "hex": "d8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b"
+      }
+     }
+    ],
+    "answer": "d8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b",
+    "won": true
+   },
+   "control": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 100000,
+        "salt": {
+         "hex": "0825425f7c99b6d3f00d2a4764819ebb"
+        }
+       },
+       "passwordWrap": {
+        "hex": "7895b2cfec092643607d9ab733d8f05981d22f6c43d02577c4b3cd403082a6bfb502e8a176db1b4ee7f8c6224c264dd95848ce785a51eaa1557b39f0"
+       },
+       "escrow": {
+        "wrapped": {
+         "hex": "7491aecbe805223f5c7996b307fb0a3effc57840663f951acd114814261cf7fbdee21411e7a6a4575f7aadfeb5bc65def4d4d61dc635ba5a4ee9d56b"
+        },
+        "key": {
+         "hex": "d4f10e2b4865829fbcd9f613304d6a87a4c1defb1835526f8ca9c6e3001d3a57"
+        }
+       },
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     }
+    ],
+    "answer": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "won": false
+   }
+  },
+  {
+   "exercise": "escrow",
+   "bytes": "c8112e4b6885a2bfdcf91633506d8aa7c4e1fe1b3855728facc9e603203d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0ddfa1734516e8ba8c5e2ff1c39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbcd9f613304d6a87a4c1defb18",
+   "password": "RuLoFi_c5WzQ",
+   "vaultKey": "3d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0",
+   "kek": "433654274a420cfe974f54763223558cfc5022d853aec11f178a250221d3e99c",
+   "worked": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 100000,
+        "salt": {
+         "hex": "6d8aa7c4e1fe1b3855728facc9e60320"
+        }
+       },
+       "passwordWrap": {
+        "hex": "ddfa1734516e8ba8c5e2ff1ca1f7e6ebf362e7d8be7952ceb0ae02a9f55876f95bcd6dd46553c75b65de8198591c2e634f9e1efd347c84d483f4ba38"
+       },
+       "escrow": {
+        "wrapped": {
+         "hex": "d9f613304d6a87a4c1defb18c97f703a8140fac13db2e80b00277c65d75408265700415f1372cf9bc49462148104ea9a4d51f512d4175ee97566658b"
+        },
+        "key": {
+         "hex": "39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbc"
+        }
+       },
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     },
+     {
+      "method": "open_escrow",
+      "argument": {
+       "hex": "39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbc"
+      },
+      "result": {
+       "hex": "3d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0"
+      }
+     }
+    ],
+    "answer": "3d5a7794b1ceeb0825425f7c99b6d3f00d2a4764819ebbd8f5122f4c6986a3c0",
+    "won": true
+   },
+   "control": {
+    "calls": [
+     {
+      "method": "breach",
+      "argument": null,
+      "result": {
+       "kdf": {
+        "name": "PBKDF2-HMAC-SHA256",
+        "iterations": 100000,
+        "salt": {
+         "hex": "6d8aa7c4e1fe1b3855728facc9e60320"
+        }
+       },
+       "passwordWrap": {
+        "hex": "ddfa1734516e8ba8c5e2ff1ca1f7e6ebf362e7d8be7952ceb0ae02a9f55876f95bcd6dd46553c75b65de8198591c2e634f9e1efd347c84d483f4ba38"
+       },
+       "escrow": {
+        "wrapped": {
+         "hex": "d9f613304d6a87a4c1defb18c97f703a8140fac13db2e80b00277c65d75408265700415f1372cf9bc49462148104ea9a4d51f512d4175ee97566658b"
+        },
+        "key": {
+         "hex": "39567390adcae704213e5b7895b2cfec092643607d9ab7d4f10e2b4865829fbc"
+        }
+       },
+       "guessList": "(the guess list)",
+       "budget": 1048576
+      }
+     }
+    ],
+    "answer": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "won": false
+   }
+  }
+ ]
+}

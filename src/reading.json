@@ -1,0 +1,113 @@
+[
+  {
+    "label": "No escrow, in practice",
+    "citation": "Apple, “Advanced Data Protection for iCloud,” Apple Platform Security guide.",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-31",
+    "officialSource": "https://support.apple.com/guide/security/advanced-data-protection-for-icloud-sec973254c5f/web",
+    "linkLabel": "support.apple.com — Advanced Data Protection for iCloud",
+    "noDoiReason": "A vendor security guide; it has no DOI.",
+    "note": "One key, five wraps: A deployed design built from the same parts: with Advanced Data Protection on, the device has Apple delete the service keys it could use, and recovery must go through a recovery contact or a recovery key the user keeps. End to end, until escrow: The other setting of this exhibit: when the provider deletes its own keys, a breach of the provider leaves only offline guessing against the user’s own wraps."
+  },
+  {
+    "label": "PBKDF2",
+    "citation": "B. Kaliski and A. Rusch, “PKCS #5: Password-Based Cryptography Specification Version 2.1,” RFC 8018, January 2017.",
+    "doi": "10.17487/RFC8018",
+    "catalogId": "CL21397",
+    "checkedUtc": "2026-12-31",
+    "note": "What a guess costs: PBKDF2 (section 5.2): the password and salt go through an HMAC iterated c times. The iteration count is the knob this exhibit times; RFC 7914 section 11 supplies the PBKDF2-HMAC-SHA256 vectors the page checks. Challenge: The KDF the game’s records use: each guess costs the iteration count, and the budget is counted in those iterations."
+  },
+  {
+    "label": "Argon2",
+    "citation": "A. Biryukov, D. Dinu, D. Khovratovich and S. Josefsson, “Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications,” RFC 9106, September 2021.",
+    "doi": "10.17487/RFC9106",
+    "catalogId": "CL18599",
+    "checkedUtc": "2026-12-31",
+    "note": "What a guess costs: Argon2id, memory-hard: each guess must fill and revisit m kibibytes of memory, which raises the cost of the parallel hardware an attacker would use. Section 5.3 gives the test vector the page checks."
+  },
+  {
+    "label": "A 128-bit recovery secret",
+    "citation": "1Password, “About your Secret Key,” 1Password Support.",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-31",
+    "officialSource": "https://support.1password.com/secret-key-security/",
+    "linkLabel": "support.1password.com — About your Secret Key",
+    "noDoiReason": "A vendor support article; it has no DOI.",
+    "note": "Codes and trustees: A recovery secret with 128 bits of entropy that the provider never receives: the same size as this exhibit’s recovery code, and the reason a breach of the provider leaves nothing guessable."
+  },
+  {
+    "label": "HKDF",
+    "citation": "H. Krawczyk and P. Eronen, “HMAC-based Extract-and-Expand Key Derivation Function (HKDF),” RFC 5869, May 2010.",
+    "doi": "10.17487/RFC5869",
+    "catalogId": "CL18604",
+    "checkedUtc": "2026-12-31",
+    "note": "Codes and trustees: HKDF turns the code’s 128 random bits into the key that wraps the vault key. A high-entropy input needs extraction and expansion, not a slow KDF; test case A.1 is checked in exhibit 02. The lost-device ceremony: The transfer key is HKDF of the ECDH shared secret, salted with both public keys so that it is bound to the keys the two codes were computed from."
+  },
+  {
+    "label": "Secret sharing",
+    "citation": "Adi Shamir, “How to Share a Secret,” Communications of the ACM 22(11), 1979, pp. 612–613.",
+    "doi": "10.1145/359168.359176",
+    "catalogId": "CL3920",
+    "checkedUtc": "2026-12-31",
+    "note": "Codes and trustees: The threshold scheme behind the trustees: a secret is the constant term of a random polynomial of degree k − 1, any k values fix it, and fewer leave every value possible."
+  },
+  {
+    "label": "Short codes you compare",
+    "citation": "Serge Vaudenay, “Secure Communications over Insecure Channels Based on Short Authenticated Strings,” CRYPTO 2005, LNCS 3621, pp. 309–326.",
+    "doi": "10.1007/11535218_19",
+    "catalogId": "CL16221",
+    "checkedUtc": "2026-12-31",
+    "note": "The lost-device ceremony: Short authenticated strings: two devices compare a few digits over a channel the attacker cannot change (your eyes). The commitment comes first so that a relay cannot search for keys whose short codes collide."
+  },
+  {
+    "label": "How guessable passwords are",
+    "citation": "Joseph Bonneau, “The Science of Guessing: Analyzing an Anonymized Corpus of 70 Million Passwords,” IEEE Symposium on Security and Privacy 2012, pp. 538–552.",
+    "doi": "10.1109/SP.2012.49",
+    "catalogId": "CL18470",
+    "checkedUtc": "2026-12-31",
+    "note": "The server is breached: Measures how guessable real passwords are, from 70 million of them: the skew that makes an attacker’s ranked list find many users in few guesses, which is what the dictionary attack here exploits. Challenge: Why a ranked guess list is the attacker’s best order: real password choices are far from uniform, so the likeliest entries come first."
+  },
+  {
+    "label": "A guarded escrow",
+    "citation": "Apple, “Escrow security for iCloud Keychain,” Apple Platform Security guide.",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-31",
+    "officialSource": "https://support.apple.com/guide/security/escrow-security-for-icloud-keychain-sec3e341e75d/web",
+    "linkLabel": "support.apple.com — Escrow security for iCloud Keychain",
+    "noDoiReason": "A vendor security guide; it has no DOI.",
+    "note": "The server is breached: Escrow records guarded by clusters of HSMs that allow 10 attempts and then destroy the record: the rule the PIN guard models, and why a short code can be safe only behind such a guard."
+  },
+  {
+    "label": "A PIN behind an enclave",
+    "citation": "Signal, “Technology Preview for secure value recovery,” Signal blog, 19 December 2019.",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-31",
+    "officialSource": "https://signal.org/blog/secure-value-recovery/",
+    "linkLabel": "signal.org — Technology Preview for secure value recovery",
+    "noDoiReason": "A developer blog post; it has no DOI.",
+    "note": "The server is breached: Stretches a PIN with Argon2 and relies on an SGX enclave to cap guesses, saying plainly that without it an attacker with access to the service could run an offline brute-force attack."
+  },
+  {
+    "label": "A key vault for backups",
+    "citation": "WhatsApp, “Security of End-to-End Encrypted Backups,” whitepaper, version 1, 10 September 2021.",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-31",
+    "officialSource": "https://www.whatsapp.com/security/WhatsApp_Security_Encrypted_Backups_Whitepaper.pdf",
+    "linkLabel": "whatsapp.com — encrypted backups whitepaper",
+    "noDoiReason": "A vendor whitepaper; it has no DOI.",
+    "note": "The server is breached: Backup keys held in an HSM-based Backup Key Vault behind a user password, with a 64-digit key offered instead: a guarded short secret beside a long random one, the two cases of this exhibit."
+  },
+  {
+    "label": "The case against escrow",
+    "citation": "Harold Abelson, Ross Anderson, Steven M. Bellovin, Josh Benaloh, Matt Blaze, Whitfield Diffie, John Gilmore, Matthew Green, Susan Landau, Peter G. Neumann, Ronald L. Rivest, Jeffrey I. Schiller, Bruce Schneier, Michael A. Specter and Daniel J. Weitzner, “Keys Under Doormats: Mandating Insecurity by Requiring Government Access to All Data and Communications,” Journal of Cybersecurity 1(1), 2015, article tyv009.",
+    "doi": "10.1093/cybsec/tyv009",
+    "catalogId": "CL18698",
+    "checkedUtc": "2026-12-31",
+    "note": "End to end, until escrow: Argues that giving a third party access to keys adds a target that can be breached or abused, whatever the rest of the design does: this exhibit’s lesson, run on one vault."
+  }
+]

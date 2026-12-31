@@ -1,0 +1,8 @@
+[
+  {"id": "envelope-kms", "title": "Envelope KMS"},
+  {"id": "webauthn", "title": "WebAuthn"},
+  {"id": "kdf-arena", "title": "KDF Arena"},
+  {"id": "shamir-gate", "title": "Shamir Gate"},
+  {"id": "opaque-gate", "title": "OPAQUE Gate"},
+  {"id": "bcrypt-forge", "title": "Bcrypt Forge"}
+]
