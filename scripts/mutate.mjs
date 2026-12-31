@@ -99,8 +99,8 @@ export const MUTATIONS = [
   {
     id: 'M10', what: 'the old phone wraps to the true new key even when the server swapped it (the relay is never fooled)',
     file: 'src/vault/ceremony.ts',
-    anchor: 'const k = await transferKey(await ecdh(oldEph.pair.privateKey, nPubSeenByOld), oldEph.pub, nPubSeenByOld);',
-    replace: 'const k = await transferKey(await ecdh(oldEph.pair.privateKey, fresh.pub), oldEph.pub, fresh.pub);',
+    anchor: 'const k = await transferKey(await ecdh(eph.pair.privateKey, nPubSeenByOld), eph.pub, nPubSeenByOld);',
+    replace: 'const k = await transferKey(await ecdh(eph.pair.privateKey, fresh.pub), eph.pub, fresh.pub);',
     owner: CLAIM('the lost-device ceremony: the codes are recomputed from the printed keys'),
   },
   {
